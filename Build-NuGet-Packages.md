@@ -30,9 +30,9 @@ Note also that the latest pre-release version number often sits with Mocklis.Exp
 
 Do a Release build, and copy the generated NuGet package so somewhere where your build environment can get to it. Just a folder with a reference in your machine-wide NuGet.Config works perfectly for this (this file can be found at %appdata%\NuGet\), and the relevant addition is something like `<add key="LOCAL NUGET" value="C:\NuGet" />`)
 
-### 2. Update Mocklis.Core.csproj to use new package
+### 2. Update Mocklis.csproj to use new package
 
-This is the PackageReference line for the mockgenerator. Update the Version number to that of this build.
+This is the PackageReference line for the mockgenerator. Update the Version number to that of this build. Note that before version 1.1.0 this change needed to happen in Mocklis.Core.csproj.
 
 ## Update Mocklis.Experimental.csproj
 
