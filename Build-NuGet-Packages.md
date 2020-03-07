@@ -40,6 +40,8 @@ Mocklis.Experimental is perpetually pre-release, so if this build is for a real 
 
 If this build is for a pre-release then this does not have to be done.
 
+If it's not a pre-release consider whether this package needs to be re-published at all.
+
 ## Build packages in Debug Mode
 
 Mocklis is targeted at people writing and debugging unit tests. When figuring out what is going on, it helps to be able to step through source code using non-optimised code.
